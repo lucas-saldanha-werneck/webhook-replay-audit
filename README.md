@@ -25,7 +25,7 @@ O relatório também compara quantas entregas um check só de HMAC aceitaria e q
 
 ## Como rodar
 
-Python 3.10 ou mais novo, sem dependências. Para os testes: `pip install pytest`.
+Python 3.12 (a versão do CI; rodei local com 3.15), sem dependências. Para os testes: `pip install pytest`.
 
 ```sh
 python examples/make_sample.py
